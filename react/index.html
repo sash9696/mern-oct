@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>React</h2>
+
+    <h1 id="count">0</h1>
+    <button id="increment">Increment</button>
+
+
+    <script>
+
+        let count = 0;
+
+        const button = document.getElementById('increment')
+        const heading = document.getElementById('count')
+
+        button.addEventListener('click', () => {
+            count ++;
+            heading.textContent = count;
+        })
+
+
+    </script>
+
+
+    
+</body>
+</html>
